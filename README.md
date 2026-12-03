@@ -1,2 +1,46 @@
-# EKEastKilbride
-Assessment 2
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> EK  East  Kilbride </title> 
+<style>
+  body {
+    background-color: #f3fce3; /* Side margins-adjust as needed */
+    margin: 0;
+    font-family: sans-serif;
+  }
+
+  .top-bar {
+    width: 100%;
+    background-color: #2f4a01; /* Adjust as needed */
+    color: #ffffff;            /* White background */
+    padding: 50px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .top-bar h1 {
+    font-size: 22px;
+    margin: 0;
+    font-weight: 500;
+  }
+
+  .main-content {
+    background-color: #ffffff; /* White background  */
+    margin: 0 250px;           /* 250px side margins inlight green */
+    min-height: calc(100vh - 70px);
+    padding: 30px;
+    box-sizing: border-box;
+  }
+
+  @media (max-width: 900px) {
+    .main-content {
+      margin: 0 20px; /* This adjusts side margins on smaller screens */
+    }
+  }
+</style>
+
+</head>
+<body>
+
