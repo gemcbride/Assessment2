@@ -1,4 +1,5 @@
 # EK East Kilbride 
+
 It’s a dark, frosty Wednesday afternoon towards the end of November when I first visit the centre, and what immediately stands out to me is that, while the Christmas lights are up, so are the boards on many storefronts throughout the sprawling structure. 
 
 In an especially surreal scene, a life-size Nativity tableau lies behind the glass of local Christian charity The Jesus And Me (or, JAM) Trust’s shadowy shopfront; the Blessed Mother and Patron of the Dying look forlornly upon an independent café flanked by signs bluntly informing customers that the establishment will be closed until further notice, whilst Lana del Rey’s ‘Video Games’ echoes over the centre’s Tannoy system. 
